@@ -1,0 +1,251 @@
+/* =========================
+   DASHBOARD CARD
+========================= */
+
+.dashboard-card {
+  width: min(420px, 90%);
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 22px;
+
+  position: relative;
+
+  z-index: 2;
+
+  box-shadow:
+    0 25px 70px rgba(30, 35, 45, 0.15);
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.dashboard-header {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+.dashboard-brand {
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+}
+
+.dashboard-student {
+  width: 35px;
+  height: 35px;
+
+  display: grid;
+
+  place-items: center;
+
+  background: #fff0e3;
+
+  border-radius: 10px;
+}
+
+.dashboard-notification {
+  width: 35px;
+  height: 35px;
+
+  display: grid;
+
+  place-items: center;
+
+  background: #f6f7f9;
+
+  border-radius: 9px;
+}
+
+
+/* =========================
+   WELCOME
+========================= */
+
+.dashboard-welcome {
+  margin: 28px 0 20px;
+}
+
+.dashboard-welcome p {
+  color: #7b8494;
+
+  font-size: 12px;
+
+  margin-bottom: 5px;
+}
+
+.dashboard-welcome h3 {
+  font-size: 22px;
+}
+
+
+/* =========================
+   STATISTICS
+========================= */
+
+.dashboard-stats {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 12px;
+}
+
+.dashboard-stat {
+  padding: 16px;
+
+  border: 1px solid #edf0f3;
+
+  border-radius: 14px;
+}
+
+.dashboard-stat span,
+.dashboard-stat strong {
+  display: block;
+}
+
+.dashboard-stat span {
+  color: #697386;
+
+  font-size: 12px;
+
+  margin: 10px 0 5px;
+}
+
+.dashboard-stat strong {
+  font-size: 25px;
+}
+
+
+/* Icons */
+
+.stat-icon {
+  width: 36px;
+  height: 36px;
+
+  display: grid;
+
+  place-items: center;
+
+  border-radius: 9px;
+}
+
+.stat-icon.orange {
+  background: #fff0e3;
+}
+
+.stat-icon.blue {
+  background: #edf4ff;
+}
+
+
+/* =========================
+   RECENT ISSUES
+========================= */
+
+.recent-issues {
+  margin-top: 22px;
+}
+
+.recent-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 12px;
+}
+
+.recent-header span {
+  color: #ff7a00;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+
+/* Issue Row */
+
+.issue-row {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 12px 0;
+
+  border-top: 1px solid #edf0f3;
+}
+
+.issue-icon {
+  width: 35px;
+  height: 35px;
+
+  display: grid;
+
+  place-items: center;
+
+  background: #f7f8fa;
+
+  border-radius: 9px;
+}
+
+.issue-details {
+  flex: 1;
+}
+
+.issue-details strong,
+.issue-details span {
+  display: block;
+}
+
+.issue-details strong {
+  font-size: 13px;
+}
+
+.issue-details span {
+  color: #7b8494;
+
+  font-size: 11px;
+
+  margin-top: 3px;
+}
+
+
+/* =========================
+   STATUS
+========================= */
+
+.issue-status {
+  font-size: 10px;
+
+  font-weight: 700;
+
+  padding: 5px 8px;
+
+  border-radius: 20px;
+}
+
+.issue-status.active {
+  background: #fff3e8;
+
+  color: #e96800;
+}
+
+.issue-status.solved {
+  background: #eaf8ee;
+
+  color: #219653;
+}
